@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "latitude": 21.008739,
+  "longitude": 80.842781,
+  "timezone": "Asia/Kolkata",
+  "elevation_m": 0,
+  "ghi_device_id": null,
+  "minimum_clear_sky_ghi_wm2": 100,
+  "maximum_zenith_degrees": 80,
+  "smoothing_window_seconds": 60,
+  "modbus_tcp": {
+    "enabled": true,
+    "bind_ip": "0.0.0.0",
+    "port": 502,
+    "unit_id": 50,
+    "register_type": "input",
+    "address": 100,
+    "data_format": "float32",
+    "scale": 1.0,
+    "validity_address": 102
+  }
+}

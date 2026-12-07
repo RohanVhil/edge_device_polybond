@@ -1,0 +1,75 @@
+2026-07-24 15:35:38,680 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:35:53,702 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:35:58,146 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:35:58,148 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:36:12,782 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:36:13,783 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:36:13,785 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:36:27,805 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:36:32,192 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:36:32,194 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:36:46,615 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:36:47,615 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:36:47,617 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:37:01,692 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:37:06,085 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:37:06,087 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:37:20,105 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:37:21,106 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:37:21,108 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:37:35,190 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:37:41,214 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:37:41,216 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:37:55,236 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:37:56,237 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:37:56,239 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:38:10,259 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:38:14,743 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:38:14,745 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:38:28,770 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:38:29,771 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:38:29,773 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:38:43,793 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:38:48,196 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:38:48,197 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:39:02,217 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:39:03,218 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:39:03,220 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:39:17,246 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:39:21,613 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:39:21,615 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:39:35,635 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:39:36,636 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:39:36,637 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:39:40,932 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:39:40,934 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:39:54,954 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:40:00,381 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:40:00,385 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:40:14,846 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:40:19,947 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:40:19,949 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:40:33,970 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:40:38,885 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:40:38,887 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:40:53,146 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:40:59,540 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:40:59,542 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:41:13,562 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:41:18,438 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:41:18,440 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:41:32,460 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:41:37,573 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:41:37,574 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:41:51,690 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:41:58,798 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:41:58,800 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:42:12,821 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:42:17,774 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:42:17,775 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:42:33,117 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:42:38,116 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:42:38,117 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----
+2026-07-24 15:42:52,138 INFO modbusmasterapi ---- OS-LEVEL HARD RESET triggered for TCP device 192.168.10.60 ----
+2026-07-24 15:42:58,867 INFO modbusmasterapi ---- Attempting TCP connection to 192.168.10.60:502 ----
+2026-07-24 15:42:58,869 INFO modbusmasterapi ---- TCP connection successful to 192.168.10.60 ----

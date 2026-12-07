@@ -1,0 +1,186 @@
+{
+    "installer": "Rohan",
+    "number_of_devices": 6,
+    "VPP ID": 255,
+    "site id": "3",
+    "timezone":"Asia/Kolkata",
+    "mqtt server": "test.mqtt.org",
+    "device_list": [
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"SIENG",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2552100005",
+            "device_serial_no":"1822060242250044",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.60",
+                "port": "502",
+                "slave_id": "3",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"SIENG",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2552100030",
+            "device_serial_no":"1822060242250044",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.60",
+                "port": "502",
+                "slave_id": "4",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"SIENG",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2552100013",
+            "device_serial_no":"1822060242250044",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.60",
+                "port": "502",
+                "slave_id": "5",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"Elite_440",
+            "device_id":"LT:Elite_440:8401759",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.60",
+                "port": "502",
+                "slave_id": "6",
+                "part_num":"Elite_440"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"Elite_440",
+            "device_id":"HT:Elite_440:6492945",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.60",
+                "port": "502",
+                "slave_id": "7",
+                "part_num":"Elite_440"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"WMS_1",
+            "device_id":"wms:DPA053A:25060141",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.61",
+                "port": "502",
+                "slave_id": "7",
+                "part_num":"WMS_1"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"WMS_8",
+            "device_id":"wms:DPA053A:25060623",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.61",
+                "port": "502",
+                "slave_id": "1",
+                "part_num":"WMS_8"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"WMS_3",
+            "device_id":"wms:WS102:2507319",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.61",
+                "port": "502",
+                "slave_id": "4",
+                "part_num":"WMS_3"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"WMS_4",
+            "device_id":"wms:WD150IN:2502215",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.61",
+                "port": "502",
+                "slave_id": "5",
+                "part_num":"WMS_4"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"WMS_5",
+            "device_id":"wms:AT103:2502773",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.61",
+                "port": "502",
+                "slave_id": "3",
+                "part_num":"WMS_5"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Schneider",
+            "part_num":"WMS_6",
+            "device_id":"wms:RG108:2507805",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.10.61",
+                "port": "502",
+                "slave_id": "6",
+                "part_num":"WMS_6"
+            }  
+        }
+    ]
+}
